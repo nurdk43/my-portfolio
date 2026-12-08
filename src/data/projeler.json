@@ -38,7 +38,7 @@
       "Vite"
     ],
     "category": "Web",
-    "githubUrl": "https://github.com/nurdk43/lezzet-sepeti",
+    "githubUrl": "https://github.com/aysenurdkk/LezzetSepeti-website",
     "demoUrl": null,
     "isFeatured": false
   },
@@ -60,27 +60,7 @@
       "JCalendar"
     ],
     "category": "Mobil",
-    "githubUrl": "https://github.com/nurdk43/Tur-Rezervasyon-App-",
-    "demoUrl": null,
-    "isFeatured": false
-  },
-  {
-    "id": 4,
-    "title": {
-      "tr": "Routella",
-      "en": "Routella"
-    },
-    "description": {
-      "tr": "Rota planlama ve navigasyon uygulaması.",
-      "en": "Route planning and navigation application."
-    },
-    "image": "/images/routella.jpg",
-    "technologies": [
-      "Dart",
-      "Flutter"
-    ],
-    "category": "Mobil",
-    "githubUrl": "https://github.com/nurdk43/Routella",
+    "githubUrl": "https://github.com/aysenurdkk/Tur-Rezervasyon-App",
     "demoUrl": null,
     "isFeatured": false
   },
@@ -103,31 +83,8 @@
       "TailwindCSS"
     ],
     "category": "Web",
-    "githubUrl": "https://github.com/nurdk43/gym-management",
+    "githubUrl": "https://github.com/aysenurdkk/gym-management",
     "demoUrl": null,
-    "isFeatured": false
-  },
-  {
-    "id": 6,
-    "title": {
-      "tr": "Kütüphane Sistemi",
-      "en": "Library System"
-    },
-    "description": {
-      "tr": "Kullanıcıların kitapları arayabileceği, türlerine göre filtreleyebileceği, kitap detaylarını (sayfa sayısı, stok durumu) görüntüleyebileceği ve ödünç alma işlemlerini gerçekleştirebileceği modern ve kullanıcı dostu bir kütüphane yönetim sistemi.",
-      "en": "A modern and user-friendly library management system where users can search for books, filter by categories, view book details (page count, stock status), and borrow books."
-    },
-    "image": "/images/kutuphane.jpg",
-    "technologies": [
-      "React",
-      "Node.js",
-      "MongoDB",
-      "TailwindCSS",
-      "React Router DOM"
-    ],
-    "category": "Web",
-    "githubUrl": "https://github.com/aysenurdkk/kutuphane-sistemi",
-    "demoUrl": "https://kutuphane-sistemi-frontend.vercel.app/",
     "isFeatured": false
   }
 ]

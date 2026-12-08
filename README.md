@@ -52,10 +52,10 @@ my-portfolio/
 
 ```bash
 # Depoyu klonla
-git clone https://github.com/nurdk43/my-portfolio.git
+git clone https://github.com/aysenurdkk/my-portfolio-web.git
 
 # Dizine geç
-cd my-portfolio
+cd my-portfolio-web
 
 # Bağımlılıkları yükle
 npm install
